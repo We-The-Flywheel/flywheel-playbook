@@ -6,11 +6,12 @@ Every general lesson in Flywheel Academy cites passages from this repository (al
 
 ## Structure
 
-- [marketing/](marketing/): Agentic marketing operating model, loops, baselines, AEO, outreach, directory pilots and direct traffic measurement.
-- [search/](search/): Google Search Console API, Bing Webmaster Tools API, post-deploy indexing chain, keyword research and crawl audits.
+- [marketing/](marketing/): Agentic marketing operating model, loops, baselines, AEO, outreach, directory pilots, direct traffic measurement and human-in-the-loop governance.
+- [search/](search/): Google Search Console API, Bing Webmaster Tools API, post-deploy indexing chain, keyword research, crawl audits and internal linking.
 - [measurement/](measurement/): Unified GTM tag architecture, GA4 APIs, PostHog and HogQL, analytics warehousing and holdout experiments.
-- [prompting/](prompting/): Goal-first prompting briefs, guardrails, pass criteria and verifiable evidence.
-- [growth/](growth/): Trust signals, multi-channel distribution and revenue line selection and validation.
+- [prompting/](prompting/): Models, harnesses and agent loops, plus goal-first prompting briefs, guardrails, pass criteria and verifiable evidence.
+- [growth/](growth/): Trust signals, entity home and profile corroboration, multi-channel distribution and revenue line selection and validation.
+- [video-ads/](video-ads/): Planning, generating references, animating clips, assembling short AI video ads and running rights and disclosure checks.
 
 ## Editorial and confidentiality boundary
 
