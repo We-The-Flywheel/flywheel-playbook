@@ -29,7 +29,7 @@ Operating standard for delegating work to AI agents through outcome-first briefs
 - **Guardrails:** Inspect the assigned draft and preview. Keep edits in the draft. The editor owns approval and publication.
 - **Pass criteria:** Every material claim has a current primary source. The page has one distinct search intent, and unresolved factual or preview issues have a clear owner.
 - **Verification:** Open the cited sources and match the claims to the rendered preview. Compare the search intent against the existing inventory. Record the preview URL and the editor's decision when available.
-- **Information:** Start in the content hub. Use the work card, current live page, editorial brief, publishing gate and primary sources.
+- **Information:** Start in the editorial inventory. Use the work card, current live page, editorial brief, publishing gate and primary sources.
 
 ### 3. Find out whether customers can still submit an enquiry
 
